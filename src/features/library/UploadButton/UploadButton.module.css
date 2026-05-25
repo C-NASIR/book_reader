@@ -1,0 +1,24 @@
+.uploadButton {
+  border: 1px solid var(--theme-text);
+  color: var(--theme-text);
+  cursor: pointer;
+  flex: 0 0 auto;
+  font-size: 12px;
+  line-height: 1;
+  padding: 10px 12px;
+}
+
+.uploadButton:focus-within {
+  outline: 1px solid var(--theme-text);
+  outline-offset: 3px;
+}
+
+.uploadButton input {
+  clip: rect(0 0 0 0);
+  clip-path: inset(50%);
+  height: 1px;
+  overflow: hidden;
+  position: absolute;
+  white-space: nowrap;
+  width: 1px;
+}

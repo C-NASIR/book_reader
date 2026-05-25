@@ -1,0 +1,58 @@
+.themeSelect {
+  border: 0;
+  color: var(--theme-text);
+  margin: 0;
+  padding: 0;
+}
+
+.themeSelect legend {
+  color: var(--theme-muted);
+  font-size: 12px;
+  line-height: 1;
+  margin-bottom: 10px;
+  padding: 0;
+}
+
+.options {
+  display: grid;
+  gap: 7px;
+}
+
+.option {
+  align-items: center;
+  background: transparent;
+  border: 0;
+  color: var(--theme-muted);
+  cursor: pointer;
+  display: grid;
+  font-size: 11px;
+  gap: 7px;
+  grid-template-columns: 16px minmax(0, 1fr);
+  line-height: 1.15;
+  min-height: 20px;
+  padding: 0;
+  text-align: left;
+}
+
+.option:hover,
+.option[aria-pressed="true"] {
+  color: var(--theme-text);
+}
+
+.option:focus-visible {
+  outline: 1px solid var(--theme-text);
+  outline-offset: 3px;
+}
+
+.swatch {
+  background:
+    linear-gradient(
+      90deg,
+      var(--swatch-background) 0 50%,
+      var(--swatch-text) 50% 100%
+    );
+  border: 1px solid var(--theme-border);
+  display: block;
+  height: 16px;
+  width: 16px;
+}

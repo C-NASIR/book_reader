@@ -1,0 +1,37 @@
+.settings {
+  background: color-mix(in srgb, var(--theme-background) 92%, transparent);
+  border: 1px solid var(--theme-border);
+  color: var(--theme-text);
+  display: grid;
+  gap: 18px;
+  padding: 12px;
+  position: fixed;
+  right: 18px;
+  top: 18px;
+  width: 118px;
+  z-index: 5;
+}
+
+.sizeControl {
+  display: grid;
+  gap: 10px;
+}
+
+.sizeControl span {
+  color: var(--theme-muted);
+  font-size: 12px;
+  line-height: 1;
+}
+
+.sizeControl input {
+  accent-color: var(--theme-text);
+  width: 100%;
+}
+
+@media (max-width: 760px) {
+  .settings {
+    bottom: 18px;
+    right: 18px;
+    top: auto;
+  }
+}

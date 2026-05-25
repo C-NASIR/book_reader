@@ -1,0 +1,41 @@
+.content {
+  height: 100svh;
+  margin: 0;
+  max-width: none;
+  overflow: auto;
+  padding: 112px 104px 64px 10px;
+  scrollbar-width: none;
+  width: 100%;
+}
+
+.content::-webkit-scrollbar {
+  display: none;
+}
+
+.message {
+  color: var(--theme-muted);
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 24px;
+  line-height: 1.35;
+  margin: 0;
+}
+
+.viewer {
+  color: var(--theme-text);
+  margin: 0 auto;
+  max-width: 760px;
+  min-height: 58vh;
+  text-align: left;
+  width: 100%;
+}
+
+.viewer iframe {
+  background: transparent;
+}
+
+@media (max-width: 760px) {
+  .content {
+    box-sizing: border-box;
+    padding: 36px 20px 48px;
+  }
+}

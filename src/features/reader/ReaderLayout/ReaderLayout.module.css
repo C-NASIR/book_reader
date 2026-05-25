@@ -1,0 +1,15 @@
+.reader {
+  background: var(--theme-background);
+  color: var(--theme-text);
+  display: grid;
+  grid-template-columns: 250px minmax(0, 1fr);
+  height: 100svh;
+  overflow: hidden;
+}
+
+@media (max-width: 760px) {
+  .reader {
+    grid-template-columns: 1fr;
+    grid-template-rows: auto minmax(0, 1fr);
+  }
+}

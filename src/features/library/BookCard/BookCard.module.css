@@ -1,0 +1,51 @@
+.bookCard {
+  background: transparent;
+  border: 0;
+  color: var(--theme-text);
+  cursor: pointer;
+  display: grid;
+  gap: 10px;
+  padding: 0;
+  text-align: left;
+}
+
+.bookCard:focus-visible {
+  outline: 1px solid var(--theme-text);
+  outline-offset: 3px;
+}
+
+.cover {
+  align-items: center;
+  aspect-ratio: 2 / 3;
+  background: var(--theme-subtle);
+  border: 1px solid var(--theme-border);
+  color: var(--theme-muted);
+  display: flex;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 20px;
+  justify-content: center;
+  overflow: hidden;
+  width: 100%;
+}
+
+.cover img {
+  display: block;
+  height: 100%;
+  object-fit: cover;
+  width: 100%;
+}
+
+.bookTitle {
+  color: var(--theme-text);
+  display: block;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 17px;
+  line-height: 1.2;
+}
+
+.bookMeta {
+  color: var(--theme-muted);
+  display: block;
+  font-size: 12px;
+  line-height: 1.25;
+}
